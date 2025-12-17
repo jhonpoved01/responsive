@@ -1,0 +1,332 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px; /* Base desktop */
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #0664b1;
+    font-size: 1rem; 
+}
+
+header {
+    height: 250px;
+    background-image: url("imagenes/pexels-sebastiaan9977-1097456.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+header h1 {
+    text-align: center;
+    margin-top: 1.25rem;
+    color: white;
+    font-size: 2rem;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+}
+
+/* -------- MENÚ DESKTOP -------- */
+nav {
+    background-color: #022f55;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #055a9c;
+}
+
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.mobile-first{
+    background-color: #c98044bf;
+    color: white;
+    padding: 1em;
+    border-radius: 0.5em;
+    margin: 0.6em;
+}
+
+.mobile-first h2{
+    text-align: center;
+    font-size: 1.5rem;
+
+}
+
+.mobile-first p{
+    text-align: center;
+    font-size: 1rem;
+}
+
+.mobile-first button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: #9821219d;
+    color: #a98c17c4;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.desktop-first{
+    background-color: #8c2665bf;
+    padding: 1em;
+    border-radius: 0.5em;
+    margin: 0.6em;
+    color: white;
+}
+
+.desktop-first h2{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.desktop-first p{
+    text-align: center;
+    font-size: 1rem;
+}
+
+.desktop-first button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: #1e67989d;
+    color: #17c4a8c4;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* -------- FORMULARIO BASE -------- */
+.form-section {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form label {
+    font-size: 16px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    background-color: #0664b1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #044b8d;
+}
+
+
+@media (min-width: 769px) and (max-width: 992px) {
+    body {
+        background-color: #a4860ebf;
+        font-size: 16px;
+    }
+
+    header {
+        background-image: url("imagenes/pexels-clickout-pixel-1048032-10999002.jpg");
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        flex-direction: row; 
+        justify-content: center;
+    }
+
+    .mobile-first,
+    .desktop-first {
+        width: 45%;
+    }
+
+    .mobile-first h2, .desktop-first h2 {
+        font-size: 22px;
+    }
+
+    .mobile-first p, .desktop-first p {
+        font-size: 17px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li a {
+        width: 100%;
+        text-align: center;
+        border-top: 1px solid #ffffff33;
+    }
+
+    .form-section {
+        width: 90%;
+    }
+
+    .contact-form {
+        flex-direction: column;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+
+    
+}
+
+@media (max-width: 768px) {
+    body {
+        background-color: #31a3d7bf;
+        font-size: 14px;
+    }
+
+    header {
+        background-image: url("imagenes/pexels-sebastiaan9977-1480687.jpg");
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        flex-direction: row; 
+        justify-content: center;
+    }
+
+    .mobile-first h2, .desktop-first h2 {
+        font-size: 20px;
+    }
+    
+    .mobile-first p, .desktop-first p {
+        font-size: 16px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li a {
+        width: 100%;
+        text-align: center;
+        border-top: 1px solid #ffffff33;
+    }
+
+    .form-section {
+        width: 90%;
+    }
+
+    .contact-form {
+        flex-direction: column;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
+
+/* ==============================
+   🖨️ ESTILOS PARA IMPRESIÓN
+   ============================== */
+@media print {
+
+    /* Fondo blanco y texto negro */
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt;
+    }
+
+    /* Quitar menú y botones */
+    nav,
+    button {
+        display: none !important;
+    }
+
+    /* Quitar colores de tarjetas */
+    .mobile-first,
+    .desktop-first {
+        background: none !important;
+        color: black !important;
+        border: 1px solid #000;
+    }
+
+    /* Centrar y ordenar contenido */
+    .container {
+        width: 100%;
+        padding: 0;
+        display: block;
+    }
+
+    /* Títulos más sobrios */
+    h1, h2 {
+        color: black !important;
+        text-align: center;
+    }
+
+    /* Párrafos legibles */
+    p {
+        text-align: left;
+        font-size: 12pt;
+    }
+}

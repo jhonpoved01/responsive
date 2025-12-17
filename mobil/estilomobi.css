@@ -1,0 +1,96 @@
+/* -------- RESET BÁSICO -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -------- ESTILOS GENERALES (MÓVIL) -------- */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* -------- HEADER -------- */
+header {
+  background-color: #ff6600;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* -------- NAV -------- */
+nav {
+  background-color: #222;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column; /* móvil */
+}
+
+nav ul li a {
+  display: block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+}
+
+nav ul li a:hover {
+  background-color: #444;
+}
+
+/* -------- MAIN -------- */
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+section h2 {
+  margin-bottom: 10px;
+}
+
+section ul {
+  padding-left: 20px;
+}
+
+/* -------- FOOTER -------- */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+
+@media (min-width: 768px) {
+
+  nav ul {
+    flex-direction: row; /* menú horizontal */
+    justify-content: center;
+  }
+
+  nav ul li a {
+    padding: 15px 25px;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: auto;
+  }
+
+  section {
+    padding: 25px;
+  }
+}
